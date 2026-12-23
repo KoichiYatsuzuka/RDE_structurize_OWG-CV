@@ -1,0 +1,53 @@
+{
+    "file_pick": {
+        "begin_number": 10,
+        "end_number": 490,
+        "step_number": 10,
+        "loop_num": 3
+    },
+    "wavelength_range": {
+        "begin_wavelength": 300.0,
+        "end_wavelength": 700.0
+    },
+    "normalize": false,
+    "ref": 1,
+    "CV_condition": {
+        "start": 0.0,
+        "E1": 0.8,
+        "E2": 0.0,
+        "scan_rate_mVps": 10
+    },
+    "spec_interval_sec": 1,
+    "spec_CV_start_num": 5,
+
+
+
+    "_instruction": {
+        "file_pick": {
+            "begin_number": "最初に読み込むファイル番号（整数）",
+            "end_number": "最後に読み込むファイル番号（整数）。この番号も含む。",
+            "step_number": "ファイル番号の間隔（整数）。例: 10 なら 1, 11, 21, ... と10ファイル毎に読む。",
+            "loop_num": "ループ回数。2以上であれば、beginからendまでに複数回ループしていると認識し、それぞれのループごとに切って解析する。出力ファイルも分かれる。各ファイルの電位始点が異なる場合は何かのパラメータ指定が間違っている可能性が高いのでチェック"
+        },
+
+        "wavelength_range": {
+            "begin_wavelength": "波長範囲の下限 [nm]",
+            "end_wavelength": "波長範囲の上限 [nm]"
+        },
+
+        "normalize": "true なら各スペクトルを規格化する（ref による差し引きの後）。出力ファイル名に _normd が付く。",
+
+        "ref": "差し引きに使う基準スペクトル（整数）。0 なら差し引かない。1 以上なら、ref番のスペクトルを全スペクトルから差し引く（ファイル番号ではなく、各ループの何番目かを指定）。出力ファイル名に _refd-ref の値 が付く。",
+
+        "CV_condition": {
+            "start": "CV の開始電位。",
+            "E1": "CV の 1 つ目の折り返し電位",
+            "E2": "CV の 2 つ目の折り返し電位",
+            "scan_rate_mVps": "CV の掃引速度 [mV/s]"
+        },
+
+        "spec_interval_sec": "スペクトルの取得間隔 [s]",
+
+        "spec_CV_start_num": "CV測定が開始されたときのファイル番号。この番号がstartの電位と認識する。"
+    }
+}
