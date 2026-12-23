@@ -1,0 +1,5 @@
+import rdetoolkit
+import OWG_processor
+
+
+rdetoolkit.workflows.run(custom_dataset_function=OWG_processor.process_all_OWG_spectra_with_potential_data)

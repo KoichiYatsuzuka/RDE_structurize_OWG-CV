@@ -1,0 +1,11 @@
+# PyPI library used in all projects
+rdetoolkit==1.7.1
+
+# PyPI libraries used by OWG_processor
+matplotlib==3.11.2
+numpy==2.5.4
+pandas==3.1.2
+
+# ABCD is pinned to a commit, because it has no release tags. To update it, change the hash.
+# The zip archive is used instead of git+https, because the slim image has no git.
+ABCD @ https://github.com/KoichiYatsuzuka/ABCD/archive/c394f2739dca6469bf7cf09a17c09ed0481fb1d9.zip
